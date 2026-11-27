@@ -1,0 +1,77 @@
+[
+    {
+        "Name":  "EnvironmentBackground",
+        "Category":  "5af241b7-5627-4d12-bfb1-2b67d11127d7",
+        "Background":  "FF191724"
+    },
+    {
+        "Name":  "EnvironmentBody",
+        "Category":  "5af241b7-5627-4d12-bfb1-2b67d11127d7",
+        "Background":  "FF191724"
+    },
+    {
+        "Name":  "EnvironmentBodyText",
+        "Category":  "5af241b7-5627-4d12-bfb1-2b67d11127d7",
+        "Background":  "FFE0DEF4"
+    },
+    {
+        "Name":  "EnvironmentHeader",
+        "Category":  "5af241b7-5627-4d12-bfb1-2b67d11127d7",
+        "Background":  "FF191724"
+    },
+    {
+        "Name":  "EnvironmentHeaderInactive",
+        "Category":  "5af241b7-5627-4d12-bfb1-2b67d11127d7",
+        "Background":  "FF1F1D2E"
+    },
+    {
+        "Name":  "EnvironmentTab",
+        "Category":  "5af241b7-5627-4d12-bfb1-2b67d11127d7",
+        "Background":  "1A6E6A86"
+    },
+    {
+        "Name":  "EnvironmentTabInactive",
+        "Category":  "5af241b7-5627-4d12-bfb1-2b67d11127d7",
+        "Background":  "00000000"
+    },
+    {
+        "Name":  "EnvironmentBadge",
+        "Category":  "5af241b7-5627-4d12-bfb1-2b67d11127d7",
+        "Background":  "FFEBBCBA"
+    },
+    {
+        "Name":  "EnvironmentBorder",
+        "Category":  "5af241b7-5627-4d12-bfb1-2b67d11127d7",
+        "Background":  "336E6A86"
+    },
+    {
+        "Name":  "EnvironmentBorderInactive",
+        "Category":  "5af241b7-5627-4d12-bfb1-2b67d11127d7",
+        "Background":  "00000000"
+    },
+    {
+        "Name":  "EnvironmentIndicator",
+        "Category":  "5af241b7-5627-4d12-bfb1-2b67d11127d7",
+        "Background":  "FFE0DEF4"
+    },
+    {
+        "Name":  "EnvironmentLayeredBackground",
+        "Category":  "5af241b7-5627-4d12-bfb1-2b67d11127d7",
+        "Background":  "00000000"
+    },
+    {
+        "Name":  "EnvironmentLayeredBorder",
+        "Category":  "5af241b7-5627-4d12-bfb1-2b67d11127d7",
+        "Background":  "336E6A86"
+    },
+    {
+        "Name":  "EnvironmentLogo",
+        "Category":  "5af241b7-5627-4d12-bfb1-2b67d11127d7",
+        "Background":  "FFEBBCBA"
+    },
+    {
+        "Name":  "StatusBarBackgroundFillRest",
+        "Category":  "5af241b7-5627-4d12-bfb1-2b67d11127d7",
+        "Background":  "FF191724"
+    }
+]

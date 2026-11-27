@@ -1,0 +1,16 @@
+<PackageManifest Version="2.0.0" xmlns="http://schemas.microsoft.com/developer/vsx-schema/2011">
+  <Metadata>
+    <Identity Id="MyVsThemes.RosePine" Version="1.0.0" Language="en-US" Publisher="Maciej Warszawski"/>
+    <DisplayName>Rosé Pine Themes</DisplayName>
+    <Description>Rosé Pine, Moon, and Dawn for Visual Studio 2026.</Description>
+  </Metadata>
+  <Installation><InstallationTarget Id="Microsoft.VisualStudio.Community" Version="[18.7,19.0)"><ProductArchitecture>amd64</ProductArchitecture></InstallationTarget></Installation>
+  <Dependencies/>
+  <Assets>
+    <Asset Type="Microsoft.VisualStudio.VsPackage" Path="rose-pine.pkgdef"/>
+    <Asset Type="Microsoft.VisualStudio.VsPackage" Path="rose-pine-moon.pkgdef"/>
+    <Asset Type="Microsoft.VisualStudio.VsPackage" Path="rose-pine-dawn.pkgdef"/>
+  </Assets>
+  <Prerequisites><Prerequisite Id="Microsoft.VisualStudio.Component.CoreEditor" Version="[18.7,19.0)" DisplayName="Visual Studio core editor"/></Prerequisites>
+</PackageManifest>
+
