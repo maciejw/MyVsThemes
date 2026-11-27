@@ -1,6 +1,6 @@
-<PackageManifest Version="2.0.0" xmlns="http://schemas.microsoft.com/developer/vsx-schema/2011">
+﻿<PackageManifest Version="2.0.0" xmlns="http://schemas.microsoft.com/developer/vsx-schema/2011">
   <Metadata>
-    <Identity Id="MyVsThemes.RosePine" Version="1.0.0" Language="en-US" Publisher="Maciej Warszawski"/>
+    <Identity Id="MyVsThemes.RosePine" Version="1.0.4" Language="en-US" Publisher="Maciej Warszawski"/>
     <DisplayName>Rosé Pine Themes</DisplayName>
     <Description>Rosé Pine, Moon, and Dawn for Visual Studio 2026.</Description>
   </Metadata>
